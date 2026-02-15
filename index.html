@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine's Day, Jillian 💝</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#1a0a0a;color:#f5e6e0;font-family:'Inter',sans-serif;overflow-x:hidden}
+.hearts-bg{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.heart-float{position:absolute;font-size:1.2rem;opacity:0;animation:floatUp 6s ease-in infinite}
+@keyframes floatUp{0%{opacity:0;transform:translateY(100vh) rotate(0deg)}20%{opacity:.6}80%{opacity:.4}100%{opacity:0;transform:translateY(-10vh) rotate(45deg)}}
+section{position:relative;z-index:1}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;background:radial-gradient(ellipse at center,#2d0a0a 0%,#1a0a0a 70%)}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,8vw,5rem);font-weight:700;background:linear-gradient(135deg,#ff6b8a,#ff9a9e,#ffd1d1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:.5rem;animation:fadeIn 1.5s ease}
+.hero .subtitle{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1.1rem,3vw,1.6rem);color:#e8a0a0;margin-bottom:2rem;animation:fadeIn 2s ease}
+.hero .big-heart{font-size:5rem;animation:pulse 1.5s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.scroll-hint{position:absolute;bottom:2rem;animation:bounce 2s infinite;font-size:.9rem;color:#c88}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+.section{padding:5rem 2rem;max-width:700px;margin:0 auto;text-align:center}
+.section h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,2.8rem);color:#ff9a9e;margin-bottom:1.5rem}
+.section p{font-size:1.1rem;line-height:1.8;color:#e0c8c8;margin-bottom:1.5rem}
+
+.menu-card{background:linear-gradient(145deg,#2a1215,#1e0e10);border:1px solid #4a2028;border-radius:16px;padding:2.5rem;margin:2rem auto;max-width:500px;box-shadow:0 8px 32px rgba(255,100,120,.1)}
+.menu-card h3{font-family:'Playfair Display',serif;font-size:1.4rem;color:#ffd1d1;margin-bottom:.3rem;letter-spacing:2px;text-transform:uppercase}
+.menu-card .menu-sub{font-family:'Playfair Display',serif;font-style:italic;color:#c88;font-size:.9rem;margin-bottom:1.5rem}
+.menu-item{display:flex;justify-content:space-between;align-items:center;padding:.8rem 0;border-bottom:1px dotted #3a1820}
+.menu-item:last-child{border:none}
+.menu-item .dish{font-size:1.05rem;color:#f5e6e0}
+.menu-item .emoji{font-size:1.4rem}
+.menu-item .note{font-size:.8rem;color:#c88;font-style:italic}
+
+.coffee-section{background:radial-gradient(ellipse at center,#1a1008,#1a0a0a);padding:5rem 2rem}
+.coffee-section h2{color:#d4a574!important}
+.ice-cream-stack{font-size:4rem;margin:1.5rem 0;animation:wobble 3s ease-in-out infinite}
+@keyframes wobble{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+
+.love-note{background:linear-gradient(145deg,#2a1520,#1e0e14);border:1px solid #4a2030;border-radius:16px;padding:3rem;margin:2rem auto;max-width:550px;font-family:'Playfair Display',serif;font-style:italic;font-size:1.2rem;line-height:1.9;color:#f0d0d0;box-shadow:0 8px 32px rgba(255,100,120,.08)}
+.love-note .sig{text-align:right;margin-top:1.5rem;font-size:1rem;color:#ff9a9e}
+
+.footer{text-align:center;padding:3rem;color:#664;font-size:.8rem}
+.footer .tiny{color:#553;font-size:.7rem;margin-top:.5rem}
+</style>
+</head>
+<body>
+
+<div class="hearts-bg" id="heartsBg"></div>
+
+<section class="hero">
+  <div class="big-heart">💝</div>
+  <h1>Happy Valentine's Day, Jillian</h1>
+  <p class="subtitle">A night of ribs, laughter, and entirely too much ice cream</p>
+  <div class="scroll-hint">↓ scroll down ↓</div>
+</section>
+
+<section class="section">
+  <h2>Tonight's Menu 🍽️</h2>
+  <p>Because nothing says romance like getting barbecue sauce on your face together.</p>
+  <div class="menu-card">
+    <h3>Chez Drewe</h3>
+    <p class="menu-sub">Valentine's Day 2026 — Reservations for Two</p>
+    <div class="menu-item">
+      <span class="dish">Slow-Cooked Ribs<br><span class="note">fall-off-the-bone, like my composure around you</span></span>
+      <span class="emoji">🍖</span>
+    </div>
+    <div class="menu-item">
+      <span class="dish">Roasted Potatoes<br><span class="note">crispy on the outside, soft on the inside — relatable</span></span>
+      <span class="emoji">🥔</span>
+    </div>
+    <div class="menu-item">
+      <span class="dish">Grilled Asparagus<br><span class="note">the one vegetable that makes us feel fancy</span></span>
+      <span class="emoji">🌿</span>
+    </div>
+    <div class="menu-item">
+      <span class="dish">Coffee Ice Cream<br><span class="note">your favorite — unlimited refills, obviously</span></span>
+      <span class="emoji">🍨</span>
+    </div>
+  </div>
+</section>
+
+<section class="coffee-section section">
+  <h2>About That Coffee Ice Cream ☕</h2>
+  <div class="ice-cream-stack">🍦☕🍦</div>
+  <p>Some people bring flowers. Some bring chocolate. But when you <em>really</em> know someone, you bring them a bowl of coffee ice cream the size of their head and pretend the second spoon is for you.</p>
+  <p style="color:#d4a574;font-family:'Playfair Display',serif;font-style:italic;font-size:1.3rem;margin-top:1rem">"Life is uncertain. Eat the ice cream first."</p>
+</section>
+
+<section class="section">
+  <h2>The Fine Print 💌</h2>
+  <div class="love-note">
+    Jillian — here's to a night of good food, sticky fingers, and zero dishes (…okay, maybe some dishes). You make even asparagus feel romantic, and that's honestly impressive.
+    <br><br>
+    Happy Valentine's Day. Now let's eat an irresponsible amount of ribs. 🍖
+    <div class="sig">— Drewe 💝</div>
+  </div>
+</section>
+
+<div class="footer">
+  <p>Made with ❤️ and a suspicious amount of barbecue sauce</p>
+  <p class="tiny">Valentine's Day 2026</p>
+</div>
+
+<script>
+const bg=document.getElementById('heartsBg');
+const hearts=['💕','💗','💖','♥️','💘','✨'];
+for(let i=0;i<25;i++){const s=document.createElement('span');s.className='heart-float';s.textContent=hearts[Math.floor(Math.random()*hearts.length)];s.style.left=Math.random()*100+'%';s.style.animationDelay=Math.random()*6+'s';s.style.animationDuration=(5+Math.random()*4)+'s';s.style.fontSize=(.8+Math.random()*.8)+'rem';bg.appendChild(s)}
+</script>
+</body>
+</html>
